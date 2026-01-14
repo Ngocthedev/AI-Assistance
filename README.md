@@ -525,3 +525,4 @@ For issues or feature requests:
 ---
 
 *AI-Assistance Plugin v1.8*
+
